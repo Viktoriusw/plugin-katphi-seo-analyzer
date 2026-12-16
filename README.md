@@ -1,15 +1,15 @@
 # SEO Analyzer Pro
 
-Plugin premium para el navegador [Katphi](https://katphi.com).
+Plugin gratuito y de código abierto para el navegador [Katphi](https://katphi.com).
 
 | | |
 |---|---|
 | Identificador | `seo_analyzer` |
 | Versión | 1.1.0 |
-| Tipo | Premium (requiere licencia del backend de Katphi) |
+| Tipo | Gratuito (código abierto, MIT) |
 | Navegador mínimo | >=1.0.0 |
 
-Professional-grade SEO auditing tool with comprehensive analysis, tiered features, and advanced reporting capabilities
+Professional-grade SEO auditing tool with comprehensive analysis, and advanced reporting capabilities
 
 ## Funciones
 
@@ -23,11 +23,10 @@ Professional-grade SEO auditing tool with comprehensive analysis, tiered feature
 - Sistema de puntuación SEO (0-100)
 - Exportación a JSON, CSV y PDF
 - Historial de análisis y comparaciones
-- Análisis por niveles (FREE, PRO, ENTERPRISE)
 
 ## Instalación
 
-Se instala desde la Plugin Store del navegador con una cuenta que tenga licencia. Este repositorio contiene la misma versión que distribuye la tienda.
+Se instala gratis desde la Plugin Store del navegador. Este repositorio contiene la misma versión que distribuye la tienda.
 
 ## Licencia
 

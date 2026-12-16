@@ -14,8 +14,6 @@
         "analytics"
     ],
     "price": 0,
-    "currency": "EUR",
-    "billing_cycle": "free",
     "trial_days": 0,
     "features": [
         "Análisis completo de meta tags y estructura SEO",
@@ -33,7 +31,7 @@
     "tiers": {
         "free": {
             "name": "FREE",
-            "price": 0.0,
+            "price": 0,
             "daily_analyses": 10,
             "features": [
                 "Análisis básicos (meta, encabezados, imágenes, enlaces)",
@@ -43,7 +41,7 @@
         },
         "professional": {
             "name": "PROFESSIONAL",
-            "price": 19.99,
+            "price": 0,
             "daily_analyses": -1,
             "features": [
                 "Todas las características FREE",
@@ -59,7 +57,7 @@
         },
         "enterprise": {
             "name": "ENTERPRISE",
-            "price": 49.99,
+            "price": 0,
             "daily_analyses": -1,
             "features": [
                 "Todas las características PROFESSIONAL",

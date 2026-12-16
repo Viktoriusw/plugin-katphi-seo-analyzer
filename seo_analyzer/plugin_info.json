@@ -5,11 +5,16 @@
     "version": "1.0.0",
     "author": "Katphi Team",
     "category": "seo_marketing",
-    "tags": ["seo", "analysis", "audit", "optimization", "marketing", "analytics"],
-    "price": 19.99,
-    "currency": "USD",
-    "billing_cycle": "monthly",
-    "trial_days": 14,
+    "tags": [
+        "seo",
+        "analysis",
+        "audit",
+        "optimization",
+        "marketing",
+        "analytics"
+    ],
+    "price": 0,
+    "trial_days": 0,
     "features": [
         "Análisis completo de meta tags y estructura SEO",
         "Análisis de jerarquía de encabezados (H1-H6)",
@@ -26,7 +31,7 @@
     "tiers": {
         "free": {
             "name": "FREE",
-            "price": 0.00,
+            "price": 0,
             "daily_analyses": 10,
             "features": [
                 "Análisis básicos (meta, encabezados, imágenes, enlaces)",
@@ -36,7 +41,7 @@
         },
         "professional": {
             "name": "PROFESSIONAL",
-            "price": 19.99,
+            "price": 0,
             "daily_analyses": -1,
             "features": [
                 "Todas las características FREE",
@@ -52,7 +57,7 @@
         },
         "enterprise": {
             "name": "ENTERPRISE",
-            "price": 49.99,
+            "price": 0,
             "daily_analyses": -1,
             "features": [
                 "Todas las características PROFESSIONAL",
@@ -81,7 +86,7 @@
         "textstat>=0.7.3"
     ],
     "compatibility": ">=1.0.0",
-    "premium": true,
+    "premium": false,
     "icon": "icons/seo.svg",
     "screenshots": [],
     "changelog": {
@@ -99,4 +104,3 @@
         "priority": "enterprise_only"
     }
 }
-
