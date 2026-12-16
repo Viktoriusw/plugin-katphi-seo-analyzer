@@ -1,0 +1,9 @@
+{
+  "plugin_id": "seo_analyzer",
+  "installed_at": "2026-07-29T21:49:12.274143",
+  "checksum": "6d97a41b56c4c1694aed2f11ea9e3e4b8b4dbd3a8540bd98c2da4f6824820302",
+  "size_bytes": 76229,
+  "file_count": 61,
+  "source": "backend",
+  "version": "1.0.0"
+}
